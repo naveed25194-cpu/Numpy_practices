@@ -1,0 +1,89 @@
+import numpy as np
+
+# # # Creating Arrays
+# # arr = np.array([1, 2, 3, 4, 5])
+
+# # print(arr)
+
+
+# # # 1D
+# # a = np.array([1, 2, 3])
+# # print(a)
+
+# # # 2D
+# # a = np.array([[1, 2], [3, 4]])
+# # print(a)
+
+# # # 3D
+# # a = np.array([[[1, 2], [3, 4]]])
+# # print(a)
+
+# arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+# print(arr.ndim)   # Dimensions
+# print(arr.shape)  # Rows and columns
+# print(arr.size)   # Total elements
+# print(arr.dtype)  # Data type
+
+# # =======================================================================
+
+
+# arr = np.array([10, 20, 30, 40])
+
+# print(arr[0])  # 10
+# print(arr[2])  # 30
+# print(arr[-1]) # 40
+# print(arr[-4]) # 10
+
+# arr = np.array([10, 20, 30, 40, 50])
+
+# print(arr[1:4])
+
+# =========================================================================
+
+
+
+# a = np.array([1, 2, 3])
+# b = np.array([4, 5, 6])
+
+# print(a + b)  # Addition
+# print(a - b)  # Subtraction
+# print(a * b)  # Multiplication
+# print(a / b)  # Division
+# print(a ** 2) # Power
+# ===========================================================================
+
+
+# import numpy as np
+
+# arr = np.array([10, 20, 30, 40])
+
+# print("Sum:", np.sum(arr))
+
+# print("Average:", np.mean(arr))
+
+# print("Maximum:", np.max(arr))
+
+# print("Minimum:", np.min(arr))
+
+# print("Standard deviation:", np.std(arr))
+
+# print("Median:", np.median(arr))
+
+# print("Square root:", np.sqrt(arr))
+
+# ============================================================================
+
+
+# import numpy as np
+
+# a = np.array([1, 2, 3])
+# b = np.array([4, 5, 6])
+
+# print(a + b)
+
+
+# ================================================================
+
+
+
