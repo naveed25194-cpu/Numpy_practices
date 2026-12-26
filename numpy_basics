@@ -87,3 +87,88 @@ import numpy as np
 
 
 
+
+
+
+# # array multiplication
+
+# import numpy as np
+
+# a = np.array([1, 2, 3])
+
+# print(a * 2)
+
+
+
+# #########################hi
+# import time
+# import numpy as np
+
+# size = 1_000_000
+
+# # 1. Create a Python list and a NumPy array with 1 million numbers
+# py_list = list(range(size))
+# np_array = np.arange(size)
+
+# # 2. Measure time for Python List (adding 5 bonus marks to every student)
+# start_time = time.time()
+# py_result = [x + 5 for x in py_list]
+# py_time = time.time() - start_time
+
+# # 3. Measure time for NumPy Array (adding 5 bonus marks to every student)
+# start_time = time.time()
+# np_result = np_array + 5
+# np_time = time.time() - start_time
+
+# print(f"Python List Time: {py_time:.5f} seconds")
+# print(f"NumPy Array Time: {np_time:.5f} seconds")
+# print(f"NumPy is roughly {py_time / np_time:.1f}x faster!")
+
+
+# ===========================================================================
+
+
+
+
+# import numpy as np
+
+# # 1. Mixed Python list (allowed)
+# py_list = [85, 90.5, "Absent"]
+# print("Python list:", py_list)
+
+# # 2. Mixing int and float in NumPy (NumPy converts everything to float!)
+# marks_mixed = np.array([85, 90.5, 78])
+# print("Mixed int/float array:", marks_mixed)
+# print("Data type:", marks_mixed.dtype)
+
+# # 3. Forcing a smaller fixed data type for memory efficiency
+# pixels = np.array([0, 128, 255], dtype=np.uint8)
+# print("Pixels array:", pixels)
+# print("Pixels dtype:", pixels.dtype)
+# print("Bytes per element:", pixels.itemsize)
+
+
+
+# ================================================
+
+
+
+# import numpy as np
+
+# arr = np.array([10, 20, "30"])
+
+# print(arr)
+# print(arr.dtype)
+
+
+# marks = np.array([72, 88, 95, 60, 81], dtype=np.uint8)
+
+# default_marks = np.array([72, 88, 95, 60, 81])
+
+# print("uint8 memory:", marks.nbytes)
+# print("Default memory:", default_marks.nbytes)
+
+
+# ===========================================================
+
+
